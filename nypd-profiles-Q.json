@@ -1291,7 +1291,73 @@
 		"recognition_count": 2,
 		"arrest_count": 95,
 		"reports": {
-			"discipline": []
+			"summary": {
+				"command": "108 PRECINCT",
+				"assignment_date": "11/25/2023",
+				"ethnicity": "WHITE",
+				"rank_desc": "POLICE OFFICER",
+				"shield_no": "8306",
+				"appt_date": "7/10/2006"
+			},
+			"ranks": [
+				{
+					"rank": "POLICE OFFICER",
+					"date": "7/10/2006",
+					"shield_no": "8306"
+				}
+			],
+			"documents": [
+				{
+					"date": "9/9/2025",
+					"url": "https://nypdonline.org/files/942388_09092025_2025037.pdf",
+					"type": "Trial Decision"
+				}
+			],
+			"disciplineHistory": [
+				{
+					"entry": "12/14/2018 12:00:00 AM",
+					"charges_count": 3
+				}
+			],
+			"discipline": [
+				{
+					"charges": [
+						{
+							"disposition": "GUILTY",
+							"description": "Violated confidential informant procedures.",
+							"group_id": "1",
+							"penalty": "DISMISSAL PROBATION (12 month(s) ), VACATION DAYS (60 day(s) )"
+						},
+						{
+							"disposition": "GUILTY",
+							"description": "Wrongfully accessed confidential Department information.",
+							"group_id": "1",
+							"penalty": "DISMISSAL PROBATION (12 month(s) ), VACATION DAYS (60 day(s) )"
+						},
+						{
+							"disposition": "GUILTY",
+							"description": "Gambling.",
+							"group_id": "1",
+							"penalty": "DISMISSAL PROBATION (12 month(s) ), VACATION DAYS (60 day(s) )"
+						}
+					]
+				}
+			],
+			"arrests": {
+				"felony": 24,
+				"misdemeanor": 67,
+				"violation": 4
+			},
+			"awards": [
+				{
+					"date": "7/25/2021",
+					"name": "EXCELLENT POLICE DUTY"
+				},
+				{
+					"date": "6/2/2020",
+					"name": "EXCELLENT POLICE DUTY"
+				}
+			]
 		},
 		"command": "108 PRECINCT"
 	},
@@ -3643,29 +3709,7 @@
 		"recognition_count": 0,
 		"arrest_count": 31,
 		"reports": {
-			"summary": {
-				"command": "CANDIDATE ASSESSMENT DIVISION",
-				"assignment_date": "9/23/2026",
-				"ethnicity": "HISPANIC",
-				"rank_desc": "POLICE OFFICER",
-				"shield_no": "6642",
-				"appt_date": "4/13/2022"
-			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "4/13/2022",
-					"shield_no": "6642"
-				}
-			],
-			"documents": [],
-			"disciplineHistory": [],
-			"discipline": [],
-			"arrests": {
-				"felony": 4,
-				"misdemeanor": 27
-			},
-			"awards": []
+			"discipline": []
 		},
 		"command": "CANDIDATE ASSESSMENT DIVISION"
 	},
@@ -4270,7 +4314,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 29,
-				"misdemeanor": 61,
+				"misdemeanor": 62,
 				"other": 1
 			},
 			"awards": [
@@ -8143,7 +8187,7 @@
 		"shield_no": "5496",
 		"appt_date": "4/25/2018",
 		"recognition_count": 13,
-		"arrest_count": 96,
+		"arrest_count": 97,
 		"reports": {
 			"summary": {
 				"command": "077 PRECINCT",
