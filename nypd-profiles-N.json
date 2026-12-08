@@ -1513,7 +1513,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"felony": 2
+			},
 			"awards": []
 		},
 		"command": "028 PRECINCT"
@@ -2314,7 +2316,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"misdemeanor": 2
+			},
 			"awards": []
 		},
 		"command": "014 PCT-MIDTOWN SO. PCT"
@@ -2663,7 +2667,7 @@
 		"shield_no": "26498",
 		"appt_date": "2/24/2021",
 		"recognition_count": 2,
-		"arrest_count": 135,
+		"arrest_count": 137,
 		"reports": {
 			"summary": {
 				"command": "123 PRECINCT",
@@ -2685,8 +2689,8 @@
 			"discipline": [],
 			"arrests": {
 				"infraction": 1,
-				"felony": 36,
-				"misdemeanor": 97,
+				"felony": 37,
+				"misdemeanor": 98,
 				"violation": 1
 			},
 			"awards": [
@@ -3902,7 +3906,7 @@
 			"arrests": {
 				"infraction": 1,
 				"felony": 35,
-				"misdemeanor": 30,
+				"misdemeanor": 33,
 				"violation": 2
 			},
 			"awards": []
@@ -4465,7 +4469,7 @@
 		"shield_no": "24197",
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
-		"arrest_count": 37,
+		"arrest_count": 39,
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 33",
@@ -4487,8 +4491,8 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 4,
-				"misdemeanor": 32,
-				"violation": 1
+				"misdemeanor": 33,
+				"violation": 2
 			},
 			"awards": []
 		},
@@ -6309,18 +6313,7 @@
 				"shield_no": "1976",
 				"appt_date": "10/15/1990"
 			},
-			"ranks": [
-				{
-					"rank": "POLICE OFFICER",
-					"date": "10/15/1990",
-					"shield_no": "22264"
-				},
-				{
-					"rank": "DETECTIVE",
-					"date": "2/25/2005",
-					"shield_no": "1976"
-				}
-			],
+			"ranks": [],
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
@@ -6329,24 +6322,7 @@
 				"misdemeanor": 313,
 				"other": 4
 			},
-			"awards": [
-				{
-					"date": "8/28/1994",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "8/3/1993",
-					"name": "EXCELLENT POLICE DUTY"
-				},
-				{
-					"date": "1/13/1993",
-					"name": "COMMENDATION"
-				},
-				{
-					"date": "4/8/1992",
-					"name": "EXCELLENT POLICE DUTY"
-				}
-			]
+			"awards": []
 		},
 		"command": "048 DET SQUAD"
 	},
@@ -9253,7 +9229,7 @@
 		"shield_no": "26564",
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
-		"arrest_count": 41,
+		"arrest_count": 42,
 		"reports": {
 			"summary": {
 				"command": "049 PRECINCT",
@@ -9274,7 +9250,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 12,
+				"felony": 13,
 				"misdemeanor": 29
 			},
 			"awards": []
@@ -9332,8 +9308,8 @@
 		"arrest_count": 14,
 		"reports": {
 			"summary": {
-				"command": "EXTENDED LEAVE SERVICES GROUP",
-				"assignment_date": "1/26/2026",
+				"command": "IN-SERVICE TRAINING SECTION",
+				"assignment_date": "12/4/2026",
 				"ethnicity": "HISPANIC",
 				"rank_desc": "POLICE OFFICER",
 				"shield_no": "2936",
@@ -9360,7 +9336,7 @@
 				}
 			]
 		},
-		"command": "EXTENDED LEAVE SERVICES GROUP"
+		"command": "IN-SERVICE TRAINING SECTION"
 	},
 	{
 		"taxid": 944278,
@@ -22920,7 +22896,7 @@
 			"arrests": {
 				"infraction": 4,
 				"felony": 45,
-				"misdemeanor": 180,
+				"misdemeanor": 181,
 				"violation": 13
 			},
 			"awards": []
@@ -27309,7 +27285,7 @@
 		"shield_no": "8653",
 		"appt_date": "1/14/2009",
 		"recognition_count": 0,
-		"arrest_count": 65,
+		"arrest_count": 130,
 		"reports": {
 			"summary": {
 				"command": "POLICE ACADEMY",
@@ -30831,7 +30807,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 1,
-				"misdemeanor": 31,
+				"misdemeanor": 32,
 				"violation": 1
 			},
 			"awards": [
@@ -32097,7 +32073,7 @@
 		"shield_no": "5642",
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
-		"arrest_count": 12,
+		"arrest_count": 14,
 		"reports": {
 			"summary": {
 				"command": "025 PRECINCT",
@@ -32118,7 +32094,8 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"misdemeanor": 12
+				"felony": 1,
+				"misdemeanor": 13
 			},
 			"awards": []
 		},
@@ -33381,7 +33358,7 @@
 		"shield_no": "11831",
 		"appt_date": "11/2/2020",
 		"recognition_count": 3,
-		"arrest_count": 173,
+		"arrest_count": 174,
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 11",
@@ -33403,7 +33380,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 22,
-				"misdemeanor": 146,
+				"misdemeanor": 147,
 				"violation": 5
 			},
 			"awards": [
@@ -35764,7 +35741,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"misdemeanor": 1
+			},
 			"awards": []
 		},
 		"command": "075 PRECINCT"
@@ -36381,7 +36360,9 @@
 			"documents": [],
 			"disciplineHistory": [],
 			"discipline": [],
-			"arrests": {},
+			"arrests": {
+				"misdemeanor": 1
+			},
 			"awards": []
 		},
 		"command": "044 PRECINCT"
@@ -38560,7 +38541,7 @@
 		"shield_no": "26201",
 		"appt_date": "1/29/2025",
 		"recognition_count": 0,
-		"arrest_count": 28,
+		"arrest_count": 29,
 		"reports": {
 			"summary": {
 				"command": "044 PRECINCT",
@@ -38587,7 +38568,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 8,
-				"misdemeanor": 20
+				"misdemeanor": 21
 			},
 			"awards": []
 		},
@@ -38870,7 +38851,7 @@
 		"shield_no": "26223",
 		"appt_date": "7/5/2017",
 		"recognition_count": 4,
-		"arrest_count": 171,
+		"arrest_count": 172,
 		"reports": {
 			"summary": {
 				"command": "TRANSIT DISTRICT 11",
@@ -38892,7 +38873,7 @@
 			"discipline": [],
 			"arrests": {
 				"felony": 16,
-				"misdemeanor": 146,
+				"misdemeanor": 147,
 				"violation": 9
 			},
 			"awards": [
@@ -39790,7 +39771,7 @@
 		"shield_no": "3762",
 		"appt_date": "1/6/2020",
 		"recognition_count": 5,
-		"arrest_count": 112,
+		"arrest_count": 113,
 		"reports": {
 			"summary": {
 				"command": "050 DET SQUAD",
@@ -39821,7 +39802,7 @@
 			"disciplineHistory": [],
 			"discipline": [],
 			"arrests": {
-				"felony": 46,
+				"felony": 47,
 				"misdemeanor": 64,
 				"violation": 2
 			},
